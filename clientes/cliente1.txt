@@ -1,0 +1,7 @@
+Cliente
+
+Nome: Maria Silva
+CPF: 123.456.789-00
+Telefone: (51) 99999-0000
+Email: maria@email.com
+Cidade: Canoas
